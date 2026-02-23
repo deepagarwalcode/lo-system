@@ -1,0 +1,10 @@
+{
+  "name": "domain-renewal-automation",
+  "private": true,
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "check:backend": "npm --prefix backend run check",
+    "check:frontend": "npm --prefix frontend run check"
+  }
+}
